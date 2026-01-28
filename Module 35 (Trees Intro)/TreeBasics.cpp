@@ -72,4 +72,5 @@ int main(){
     cout<<"Size: "<<size(root)<<endl;
     cout<<"Max Element: "<<maxnode(root)<<endl;
     cout<<"Levels: "<<levels(root)<<endl;
+    cout<<"Levels: "<<levels(root)<<endl;
 }
